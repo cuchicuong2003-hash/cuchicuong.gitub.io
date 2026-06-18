@@ -1,0 +1,10 @@
+# Temporary files
+*.log
+
+# IDE files
+.vscode/
+.idea/
+
+# Customizations
+.agents/
+.gemini/

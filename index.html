@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khám Phá Hàn Quốc | Trang Web Giới Thiệu Cảnh Đẹp Tuyệt Mỹ</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Trang web giới thiệu các danh lam thắng cảnh, cung điện cổ kính, hòn đảo thơ mộng và những nét văn hóa du lịch độc đáo tại Hàn Quốc. Trải nghiệm giao diện cao cấp.">
+  <meta name="keywords" content="hàn quốc, du lịch hàn quốc, cảnh đẹp hàn quốc, đảo jeju, seoul, cung điện gyeongbokgung, tháp n seoul, làng cổ bukchon">
+  <meta name="author" content="Antigravity Web Designs">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Khám Phá Hàn Quốc | Trang Web Giới Thiệu Cảnh Đẹp Tuyệt Mỹ">
+  <meta property="og:description" content="Khám phá vẻ đẹp pha trộn giữa truyền thống và hiện đại của Hàn Quốc qua những góc nhìn điện ảnh chân thực nhất.">
+  <meta property="og:image" content="assets/hero-bg.png">
+
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- BACKGROUND AUDIO FOR LO-FI AMBIENT MUSIC -->
+  <audio id="bg-audio" loop></audio>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar" id="main-navbar">
+      <a href="#" class="logo" id="site-logo">
+        KOREA<span class="logo-dot"></span>
+      </a>
+      <ul class="nav-links" id="navigation-menu">
+        <li><a href="#hero" class="active" data-i18n="nav-home">Trang Chủ</a></li>
+        <li><a href="#about" data-i18n="nav-overview">Tổng Quan</a></li>
+        <li><a href="#destinations" data-i18n="nav-destinations">Địa Điểm</a></li>
+        <li><a href="#gallery" data-i18n="nav-gallery">Thư Viện</a></li>
+        <li><a href="#tips" data-i18n="nav-tips">Kinh Nghiệm</a></li>
+      </ul>
+      <div class="nav-controls">
+        <div class="lang-switcher" id="lang-switcher">
+          <button class="lang-btn active" data-lang="vi">VI</button>
+          <span class="lang-divider">|</span>
+          <button class="lang-btn" data-lang="ko">KO</button>
+        </div>
+        <button class="audio-control-btn" id="audio-control-btn" title="Phát nhạc nền thư giãn" data-i18n-title="nav-audio-title">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- MAIN APP CONTENTS -->
+  <main>
+    
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+      <div class="hero-background"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <span class="hero-tagline" data-i18n="hero-tagline">Hành trình chạm ngõ xứ sở Kim Chi</span>
+        <h1 class="hero-title" data-i18n="hero-title">Khám Phá Vẻ Đẹp<br>Tuyệt Mỹ Của <span class="text-gradient">Hàn Quốc</span></h1>
+        <p class="hero-subtitle" data-i18n="hero-subtitle">Nơi giao thoa hoàn hảo giữa những di sản cổ kính ngàn năm tuổi và nhịp sống hiện đại, năng động đầy sắc màu rực rỡ.</p>
+        <div class="hero-actions">
+          <a href="#destinations" class="btn btn-primary" id="btn-explore" data-i18n="hero-btn-explore">Bắt đầu khám phá</a>
+          <a href="#about" class="btn btn-secondary" id="btn-learn-more" data-i18n="hero-btn-learn">Tìm hiểu thêm</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION (TỔNG QUAN HÀN QUỐC) -->
+    <section class="about" id="about">
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <span class="section-subtitle" data-i18n="about-subtitle">Tổng quan</span>
+          <h2 class="section-title" data-i18n="about-title">Vẻ Đẹp Bốn Mùa Quyến Rũ</h2>
+          <p data-i18n="about-desc-1">Hàn Quốc (Nam Triều Tiên) không chỉ nổi tiếng with những bộ phim tình cảm lãng mạn hay nền văn hóa K-Pop sôi động. Đằng sau đó là một vùng đất sở hữu thiên nhiên trác tuyệt với bốn mùa rõ rệt, mang đến những sắc thái hoàn toàn khác biệt trong năm.</p>
+          <p data-i18n="about-desc-2">Từ những cánh hoa anh đào nở rộ đón xuân sang, bãi biển xanh ngọc ngày hè Jeju, thảm lá phong đỏ rực nhuộm màu mùa thu tại Seoraksan đến cảnh tượng tuyết trắng bao phủ những mái đình cổ kính dịp đông về. Tất cả tạo nên một bức tranh hoàn mỹ sẵn sàng đón chào du khách.</p>
+          
+          <div class="about-stats">
+            <div class="stat-card">
+              <span class="stat-number" data-i18n="about-stat-number-1">4</span>
+              <span class="stat-label" data-i18n="about-stat-label-1">Mùa khí hậu đặc sắc</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-i18n="about-stat-number-2">15+</span>
+              <span class="stat-label" data-i18n="about-stat-label-2">Di sản văn hóa UNESCO</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-image-wrapper reveal" style="transition-delay: 0.2s;">
+          <img src="assets/gyeongbokgung.png" alt="Cung điện Gyeongbokgung trong mùa thu lá đỏ" class="about-image" loading="lazy">
+          <div class="about-image-overlay">
+            <p class="about-image-caption" data-i18n="about-img-caption">Mùa thu lá phong nhuộm đỏ tại Cung điện Gyeongbokgung</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ABOUT SECTION THEMES GRID -->
+      <div class="about-themes reveal">
+        <h3 data-i18n="about-themes-header">Hành Trình Khám Phá Theo Chủ Đề</h3>
+        <div class="themes-grid">
+          <!-- Theme 1 -->
+          <div class="theme-card">
+            <span class="theme-icon">🏯</span>
+            <h4 class="theme-title" data-i18n="theme-title-1">Dấu Ấn Cổ Kính & Lịch Sử</h4>
+            <ul class="theme-list">
+              <li data-i18n="theme-1-item"><strong>Cung điện Gyeongbokgung:</strong> Cung điện lớn và đẹp nhất Seoul, nơi bạn có thể thuê đồ Hanbok để chụp ảnh.</li>
+              <li data-i18n="theme-1-item-2"><strong>Làng cổ Bukchon Hanok:</strong> Khu làng truyền thống được bảo tồn nguyên vẹn với những con hẻm nhỏ và kiến trúc nhà gỗ cổ.</li>
+              <li data-i18n="theme-1-item-3"><strong>Quảng trường Gwanghwamun:</strong> Trái tim của thủ đô, nơi có bức tượng Vua Sejong vĩ đại và tầm nhìn tuyệt đẹp ra núi Bugaksan.</li>
+            </ul>
+          </div>
+          
+          <!-- Theme 2 -->
+          <div class="theme-card">
+            <span class="theme-icon">✨</span>
+            <h4 class="theme-title" data-i18n="theme-title-2">Thắng Cảnh & Thiên Nhiên</h4>
+            <ul class="theme-list">
+              <li data-i18n="theme-2-item-1"><strong>Tháp Namsan (N Seoul Tower):</strong> Điểm ngắm toàn cảnh thành phố đẹp nhất từ trên cao, đặc biệt lãng mạn vào ban đêm.</li>
+              <li data-i18n="theme-2-item-2"><strong>Sông Hàn:</strong> Trải nghiệm đạp xe dọc bờ sông hoặc thưởng ngoạn cảnh sắc trên du thuyền.</li>
+              <li data-i18n="theme-2-item-3"><strong>Rừng Seoul (Seoul Forest):</strong> Mảng xanh rộng lớn với công viên sinh thái, điểm chụp ảnh tuyệt đẹp vào cả bốn mùa.</li>
+              <li data-i18n="theme-2-item-4"><strong>Cầu Banpo:</strong> Nơi có màn trình diễn ánh sáng và đài phun nước cầu vồng dài nhất thế giới về đêm.</li>
+            </ul>
+          </div>
+
+          <!-- Theme 3 -->
+          <div class="theme-card">
+            <span class="theme-icon">🛍️</span>
+            <h4 class="theme-title" data-i18n="theme-title-3">Kiến Trúc Hiện Đại & Sống Động</h4>
+            <ul class="theme-list">
+              <li data-i18n="theme-3-item-1"><strong>Dongdaemun Design Plaza (DDP):</strong> Công trình kiến trúc tương lai độc đáo, thường xuyên diễn ra các tuần lễ thời trang và triển lãm nghệ thuật.</li>
+              <li data-i18n="theme-3-item-2"><strong>Khu phố Myeongdong & Hongdae:</strong> Trung tâm mua sắm, ẩm thực đường phố sầm uất và nhịp sống trẻ về đêm.</li>
+              <li data-i18n="theme-3-item-3"><strong>Con đường Deoksugung Doldam-gil:</strong> Tuyến phố đi bộ thơ mộng nằm dọc theo bức tường đá của cung điện Deoksugung.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DESTINATIONS SECTION (DANH SÁCH ĐỊA ĐIỂM) -->
+    <section class="destinations" id="destinations">
+      <div class="section-header reveal">
+        <span class="section-subtitle" data-i18n="dest-subtitle">Danh lam thắng cảnh</span>
+        <h2 class="section-title" data-i18n="dest-title-header">Điểm Đến Không Thể Bỏ Lỡ</h2>
+        <p class="section-desc" data-i18n="dest-desc">Lựa chọn khu vực dưới đây để lọc các điểm đến hấp dẫn và bắt đầu lên kế hoạch cho chuyến phiêu lưu tiếp theo của bạn.</p>
+      </div>
+
+      <!-- Filters -->
+      <div class="filter-container reveal" id="region-filter-buttons">
+        <button class="filter-btn active" data-filter="all" data-i18n="filter-all">Tất Cả Địa Điểm</button>
+        <button class="filter-btn" data-filter="history" data-i18n="filter-history">Cổ Kính & Lịch Sử</button>
+        <button class="filter-btn" data-filter="nature" data-i18n="filter-nature">Thắng Cảnh & Thiên Nhiên</button>
+        <button class="filter-btn" data-filter="modern" data-i18n="filter-modern">Hiện Đại & Sống Động</button>
+      </div>
+
+      <!-- Grid of Destinations -->
+      <div class="destinations-grid" id="destinations-grid">
+        <!-- Rendered dynamically from JS -->
+      </div>
+    </section>
+
+    <!-- GALLERY SECTION (THƯ VIỆN ẢNH MOSAIC) -->
+    <section class="gallery" id="gallery">
+      <div class="section-header reveal">
+        <span class="section-subtitle" data-i18n="gallery-subtitle">Góc nhìn nghệ thuật</span>
+        <h2 class="section-title" data-i18n="gallery-title-header">Thư Viện Ảnh Du Lịch</h2>
+        <p class="section-desc" data-i18n="gallery-desc">Ghi lại những khoảnh khắc tuyệt đẹp từ ống kính nghệ thuật khắp mọi miền đất nước Hàn Quốc.</p>
+      </div>
+
+      <div class="gallery-grid reveal">
+        <!-- Item 1: Wide + Tall (feature) -->
+        <div class="gallery-item g-col-2 g-row-2" onclick="openDetails(1)">
+          <img src="assets/gyeongbokgung.png" alt="Cung điện Gyeongbokgung mùa thu" loading="lazy">
+          <div class="gallery-hover-info">
+            <span class="gallery-region" data-i18n="badge-history">Lịch sử</span>
+            <h4 class="gallery-title" data-i18n="gallery-title-gyeongbokgung">Cung điện Gyeongbokgung</h4>
+          </div>
+        </div>
+        <!-- Item 2 -->
+        <div class="gallery-item" onclick="openDetails(2)">
+          <img src="assets/bukchon.png" alt="Làng cổ Bukchon Hanok" loading="lazy">
+          <div class="gallery-hover-info">
+            <span class="gallery-region" data-i18n="badge-history">Lịch sử</span>
+            <h4 class="gallery-title" data-i18n="gallery-title-bukchon">Làng cổ Bukchon</h4>
+          </div>
+        </div>
+        <!-- Item 3 -->
+        <div class="gallery-item" onclick="openDetails(3)">
+          <img src="assets/gwanghwamun.png" alt="Quảng trường Gwanghwamun" loading="lazy">
+          <div class="gallery-hover-info">
+            <span class="gallery-region" data-i18n="badge-history">Lịch sử</span>
+            <h4 class="gallery-title" data-i18n="gallery-title-gwanghwamun">Quảng trường Gwanghwamun</h4>
+          </div>
+        </div>
+        <!-- Item 4: Tall portrait -->
+        <div class="gallery-item g-row-2" onclick="openDetails(6)">
+          <img src="assets/seoul_forest.png" alt="Rừng sinh thái Seoul Forest" loading="lazy">
+          <div class="gallery-hover-info">
+            <span class="gallery-region" data-i18n="badge-nature">Thiên nhiên</span>
+            <h4 class="gallery-title" data-i18n="gallery-title-seoul-forest">Rừng Seoul Forest</h4>
+          </div>
+        </div>
+        <!-- Item 5 -->
+        <div class="gallery-item" onclick="openDetails(4)">
+          <img src="assets/n_seoul_tower.png" alt="Tháp Namsan N Seoul Tower" loading="lazy">
+          <div class="gallery-hover-info">
+            <span class="gallery-region" data-i18n="badge-landmark">Thắng cảnh</span>
+            <h4 class="gallery-title" data-i18n="gallery-title-namsan">Tháp Namsan</h4>
+          </div>
+        </div>
+        <!-- Item 6: Wide -->
+        <div class="gallery-item g-col-2" onclick="openDetails(8)">
+          <img src="assets/ddp.png" alt="Dongdaemun Design Plaza" loading="lazy">
+          <div class="gallery-hover-info">
+            <span class="gallery-region" data-i18n="badge-modern">Hiện đại</span>
+            <h4 class="gallery-title" data-i18n="gallery-title-ddp">Kiến trúc DDP</h4>
+          </div>
+        </div>
+        <!-- Item 7 -->
+        <div class="gallery-item" onclick="openDetails(5)">
+          <img src="assets/han_river.png" alt="Hoàng hôn trên sông Hàn" loading="lazy">
+          <div class="gallery-hover-info">
+            <span class="gallery-region" data-i18n="badge-nature">Thiên nhiên</span>
+            <h4 class="gallery-title" data-i18n="gallery-title-han-river">Sông Hàn</h4>
+          </div>
+        </div>
+        <!-- Item 8 -->
+        <div class="gallery-item" onclick="openDetails(7)">
+          <img src="assets/banpo_bridge.png" alt="Cầu Banpo màn nhạc nước" loading="lazy">
+          <div class="gallery-hover-info">
+            <span class="gallery-region" data-i18n="badge-landmark">Thắng cảnh</span>
+            <h4 class="gallery-title" data-i18n="gallery-title-banpo">Cầu Banpo</h4>
+          </div>
+        </div>
+        <!-- Item 9: Wide feature -->
+        <div class="gallery-item g-col-2" onclick="openDetails(11)">
+          <img src="assets/jeju.png" alt="Đảo Ngọc Jeju bình minh" loading="lazy">
+          <div class="gallery-hover-info">
+            <span class="gallery-region" data-i18n="badge-nature">Thiên nhiên</span>
+            <h4 class="gallery-title" data-i18n="gallery-title-jeju">Đảo Ngọc Jeju</h4>
+          </div>
+        </div>
+        <!-- Item 10 -->
+        <div class="gallery-item" onclick="openDetails(9)">
+          <img src="assets/myeongdong.png" alt="Khu phố Myeongdong về đêm" loading="lazy">
+          <div class="gallery-hover-info">
+            <span class="gallery-region" data-i18n="badge-modern">Hiện đại</span>
+            <h4 class="gallery-title" data-i18n="gallery-title-myeongdong">Phố Myeongdong</h4>
+          </div>
+        </div>
+        <!-- Item 11 -->
+        <div class="gallery-item" onclick="openDetails(10)">
+          <img src="assets/deoksugung.png" alt="Đường tường đá Deoksugung" loading="lazy">
+          <div class="gallery-hover-info">
+            <span class="gallery-region" data-i18n="badge-modern">Hiện đại</span>
+            <h4 class="gallery-title" data-i18n="gallery-title-deoksugung">Đường Deoksugung</h4>
+          </div>
+        </div>
+        <!-- Item 12: Wide feature -->
+        <div class="gallery-item g-col-2 g-row-2" onclick="openDetails(13)">
+          <img src="assets/seoraksan.png" alt="Núi Seoraksan hùng vĩ" loading="lazy">
+          <div class="gallery-hover-info">
+            <span class="gallery-region" data-i18n="badge-nature">Thiên nhiên</span>
+            <h4 class="gallery-title" data-i18n="gallery-title-seoraksan">Vườn Quốc Gia Seoraksan</h4>
+          </div>
+        </div>
+        <!-- Item 13 -->
+        <div class="gallery-item g-row-2" onclick="openDetails(12)">
+          <img src="assets/gamcheon.png" alt="Làng văn hóa Gamcheon" loading="lazy">
+          <div class="gallery-hover-info">
+            <span class="gallery-region" data-i18n="badge-art">Nghệ thuật</span>
+            <h4 class="gallery-title" data-i18n="gallery-title-gamcheon">Làng Gamcheon</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRAVEL TIPS SECTION -->
+    <section class="tips" id="tips">
+      <div class="section-header reveal">
+        <span class="section-subtitle" data-i18n="tips-subtitle">Thông tin hữu ích</span>
+        <h2 class="section-title" data-i18n="tips-title-header">Kinh Nghiệm Du Lịch Bỏ Túi</h2>
+        <p class="section-desc" data-i18n="tips-desc">Chuẩn bị hành trang tốt nhất cho một hành trình trọn vẹn và nhiều trải nghiệm tại xứ sở Kim Chi.</p>
+      </div>
+
+      <div class="tips-grid">
+        <!-- Card 1 -->
+        <div class="tip-card reveal" style="transition-delay: 0.1s;">
+          <div class="tip-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path><circle cx="12" cy="12" r="4"></circle></svg>
+          </div>
+          <h3 class="tip-title" data-i18n="tip-title-1">Thời Điểm Lí Tưởng</h3>
+          <p class="tip-text" data-i18n="tip-text-1">Mùa thu (tháng 9 - 11) khí hậu mát mẻ và lá vàng lá đỏ rực rỡ, hoặc mùa xuân (tháng 3 - 5) mùa hoa đào nở rộ là hai thời điểm lý tưởng nhất để du ngoạn Hàn Quốc.</p>
+        </div>
+        <!-- Card 2 -->
+        <div class="tip-card reveal" style="transition-delay: 0.2s;">
+          <div class="tip-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+          </div>
+          <h3 class="tip-title" data-i18n="tip-title-2">Giao Thông Công Cộng</h3>
+          <p class="tip-text" data-i18n="tip-text-2">Tàu điện ngầm (Metro) và xe buýt tại Hàn cực kì phát triển. Bạn chỉ cần sở hữu một chiếc thẻ T-Money nạp tiền tiện lợi là có thể đi lại muôn nơi tại các đô thị lớn.</p>
+        </div>
+        <!-- Card 3 -->
+        <div class="tip-card reveal" style="transition-delay: 0.3s;">
+          <div class="tip-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          </div>
+          <h3 class="tip-title" data-i18n="tip-title-3">Tập Quán Văn Hóa</h3>
+          <p class="tip-text" data-i18n="tip-text-3">Hãy chào hỏi và nhận/đưa vật dụng bằng hai tay để thể hiện sự tôn trọng. Khi vào các đền chùa hoặc nhà của người bản xứ, hãy nhớ bỏ giày dép bên ngoài thềm cửa.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo">KOREA<span class="logo-dot"></span></a>
+        <p data-i18n="footer-brand-desc">Hành trình khám phá nét đẹp văn hóa và phong cảnh đầy chất thơ của Đại Hàn Dân Quốc. Cập nhật những cẩm nang tốt nhất cho kỳ nghỉ của bạn.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-icon" aria-label="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="Twitter">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+          </a>
+        </div>
+      </div>
+      
+      <div class="footer-nav">
+        <h4 data-i18n="footer-nav-1-title">Liên Kết Nhanh</h4>
+        <a href="#hero" data-i18n="nav-home">Trang Chủ</a>
+        <a href="#about" data-i18n="nav-overview">Tổng Quan</a>
+        <a href="#destinations" data-i18n="nav-destinations">Các Địa Điểm</a>
+        <a href="#gallery" data-i18n="nav-gallery">Thư Viện Ảnh</a>
+      </div>
+
+      <div class="footer-nav">
+        <h4 data-i18n="footer-nav-2-title">Liên Hệ Hỗ Trợ</h4>
+        <a href="#" data-i18n="footer-kto">Tổng cục Du lịch KTO</a>
+        <a href="#" data-i18n="footer-kmap">Bản đồ K-Map du lịch</a>
+        <a href="#" data-i18n="footer-hotline">Hotline du lịch 1330</a>
+        <a href="#" data-i18n="footer-privacy">Chính sách & Bảo mật</a>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p data-i18n="footer-rights">&copy; 2026 Du lịch Hàn Quốc. All rights reserved. Designed with passion for beauty.</p>
+      <p data-i18n="footer-lang">Ngôn ngữ: Tiếng Việt (Vietnamese)</p>
+    </div>
+  </footer>
+
+  <!-- GLASS DETAIL MODAL OVERLAY -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal-container" id="details-modal">
+      <button class="modal-close-btn" id="modal-close-btn" aria-label="Đóng bảng chi tiết" data-i18n-title="modal-close-title">&times;</button>
+      
+      <div class="modal-hero">
+        <img src="" alt="" class="modal-hero-img" id="modal-hero-img">
+        <div class="modal-hero-overlay"></div>
+        <div class="modal-header-info">
+          <span class="modal-tag" id="modal-tag">Danh mục</span>
+          <h2 class="modal-title" id="modal-title">Tên địa điểm</h2>
+        </div>
+      </div>
+      
+      <div class="modal-body">
+        <p class="modal-desc" id="modal-desc">Nội dung chi tiết giới thiệu về danh lam thắng cảnh ở đây...</p>
+        
+        <!-- Các điểm tham quan nổi bật bên trong địa điểm này -->
+        <div id="modal-sublocations-section" style="margin: 24px 0; display: none;">
+          <h4 id="modal-sublocations-header" data-i18n="modal-sublocations-header" style="font-family: var(--font-display); font-size: 1.25rem; margin-bottom: 12px; color: var(--accent-pink); font-weight: 600;">Các điểm tham quan nổi bật:</h4>
+          <div id="modal-sublocations" style="display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));">
+            <!-- Sẽ được điền động bằng JS -->
+          </div>
+        </div>
+        
+        <div class="modal-details-grid">
+          <div class="modal-detail-item">
+            <span class="modal-detail-label" data-i18n="modal-season-label">Thời điểm du lịch đẹp nhất</span>
+            <span class="modal-detail-val" id="modal-season">-</span>
+          </div>
+          <div class="modal-detail-item">
+            <span class="modal-detail-label" data-i18n="modal-fee-label">Giá vé tham khảo</span>
+            <span class="modal-detail-val" id="modal-fee">-</span>
+          </div>
+          <div class="modal-detail-item" style="grid-column: span 2;">
+            <span class="modal-detail-label" data-i18n="modal-hours-label">Giờ mở cửa</span>
+            <span class="modal-detail-val" id="modal-hours">-</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Javascript Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
